@@ -104,6 +104,14 @@ export default function Calculator() {
                             <Text style={styles.resultItemValue}>{result.time.toFixed(2)} ฿</Text>
                         </View>
                     </View>
+                    <View style={styles.creditsContainer}>
+                        <Text style={styles.creditsText}>
+                            ID: 6652410029
+                        </Text>
+                        <Text style={styles.creditsText}>
+                            NAME: พีระภัทร ล้ออัศจรรย์
+                        </Text>
+                    </View>
                 </View>
             </ScrollView>
         </KeyboardAvoidingView>
@@ -115,19 +123,19 @@ const styles = StyleSheet.create({
         flex: 1,
         justifyContent: 'center',
         alignItems: 'center',
-        marginTop: "5%",
+        marginTop: "8%",
+        backgroundColor: '#F1f2f6',
     },
     image: {
         width: 150,
         height: 150,
-        marginBottom: 20,
+        marginBottom: 10,
     },
     title: {
         fontSize: 40,
-        fontWeight: 'bold',
-        fontFamily: 'NotoSansThai_700Bold',
+        fontFamily: 'Kanit_700Bold',
         marginBottom: 20,
-        color: '#DBB229',
+        color: '#FCC618',
     },
     inputContainer: {
         width: '90%',
@@ -137,13 +145,12 @@ const styles = StyleSheet.create({
     },
     inputLabel: {
         fontSize: 20,
-        fontWeight: 'bold',
-        fontFamily: 'NotoSansThai_700Bold',
+        fontFamily: 'Kanit_700Bold',
         marginBottom: 10,
     },
     input: {
         borderRadius: 10,
-        padding: 10,
+        padding: 18,
         width: '100%',
         backgroundColor: '#E4E3E2',
         marginBottom: 10,
@@ -156,23 +163,22 @@ const styles = StyleSheet.create({
         gap: 10,
     },
     buttonCalculateText: {
-        fontSize: 20,
-        fontWeight: 'bold',
-        fontFamily: 'NotoSansThai_700Bold',
+        fontSize: 16,
+        fontFamily: 'Kanit_700Bold',
         color: '#ffffff',
         textAlign: 'center',
     },
     buttonCalculate: {
-        width: '60%',
-        padding: 10,
+        width: '64%',
+        padding: 18,
         borderRadius: 10,
-        backgroundColor: '#3AB471',
+        backgroundColor: '#009788',
         alignItems: 'center',
         justifyContent: 'center',
     },
     buttonReset: {
-        width: '36%',
-        padding: 10,
+        width: '32%',
+        padding: 18,
         borderRadius: 10,
         backgroundColor: 'transparent',
         borderWidth: 1,
@@ -181,26 +187,29 @@ const styles = StyleSheet.create({
         justifyContent: 'center',
     },
     buttonResetText: {
-        fontSize: 20,
-        fontWeight: 'bold',
-        fontFamily: 'NotoSansThai_700Bold',
+        fontSize: 16,
+        fontFamily: 'Kanit_700Bold',
         color: '#ff0000',
         textAlign: 'center',
     },
     resultContainer: {
-        backgroundColor: '#383838',
+        backgroundColor: '#2F3543',
         width: '90%',
         padding: 20,
         alignItems: 'center',
         marginTop: 20,
         gap: 10,
-        borderRadius: 10,
+        borderRadius: 15,
+        shadowColor: '#000',
+        shadowOffset: { width: 0, height: 2 },
+        shadowOpacity: 0.25,
+        shadowRadius: 3.84,
+        elevation: 5,
     },
     resultLabel: {
         fontSize: 16,
-        fontWeight: 'bold',
-        fontFamily: 'NotoSansThai_700Bold',
-        color: '#868686',
+        fontFamily: 'Kanit_700Bold',
+        color: '#878d9c',
     },
     resultValueContainer: {
         flexDirection: 'row',
@@ -210,15 +219,13 @@ const styles = StyleSheet.create({
     },
     resultValue: {
         fontSize: 40,
-        fontWeight: 'bold',
-        fontFamily: 'NotoSansThai_700Bold',
+        fontFamily: 'Kanit_700Bold',
         color: '#DBB229',
         paddingBottom: 30,
     },
     BahtText: {
         fontSize: 16,
-        fontWeight: 'bold',
-        fontFamily: 'NotoSansThai_700Bold',
+        fontFamily: 'Kanit_700Bold',
         color: '#DBB229',
     },
     divider: {
@@ -233,14 +240,22 @@ const styles = StyleSheet.create({
     },
     resultItemLabel: {
         fontSize: 16,
-        fontWeight: 'bold',
-        fontFamily: 'NotoSansThai_700Bold',
+        fontFamily: 'Kanit_700Bold',
         color: '#868686',
     },
     resultItemValue: {
         fontSize: 16,
-        fontWeight: 'bold',
-        fontFamily: 'NotoSansThai_700Bold',
+        fontFamily: 'Kanit_700Bold',
         color: '#ffffff',
+    },
+    creditsContainer: {
+        alignItems: 'center',
+        marginTop: 20,
+        marginBottom: 80,
+    },
+    creditsText: {
+        fontSize: 22,
+        fontFamily: 'Kanit_700Bold',
+        color: '#898a8a',
     },
 })

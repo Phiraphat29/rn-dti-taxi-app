@@ -1,4 +1,5 @@
-import { NotoSansThai_400Regular, NotoSansThai_700Bold, useFonts } from "@expo-google-fonts/noto-sans-thai";
+import { Kanit_400Regular, Kanit_700Bold } from "@expo-google-fonts/kanit";
+import { useFonts } from "expo-font";
 import { Stack } from "expo-router";
 import * as SplashScreen from 'expo-splash-screen';
 import { useEffect } from "react";
@@ -6,18 +7,18 @@ import { useEffect } from "react";
 SplashScreen.preventAutoHideAsync();
 
 export default function RootLayout() {
-  const [fontsLoaded] = useFonts({
-    NotoSansThai_400Regular,
-    NotoSansThai_700Bold,
+  const [fontsLoaded, fontError] = useFonts({
+    Kanit_400Regular,
+    Kanit_700Bold,
   });
 
   useEffect(() => {
-    if (fontsLoaded) {
+    if (fontsLoaded || fontError) {
       SplashScreen.hideAsync();
     }
-  }, [fontsLoaded]);
+  }, [fontsLoaded, fontError]);
 
-  if (!fontsLoaded) {
+  if (!fontsLoaded && !fontError) {
     return null;
   }
 

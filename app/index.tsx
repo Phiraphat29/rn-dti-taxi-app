@@ -18,6 +18,15 @@ export default function Index() {
         <Text style={styles.cardDescription}>THAI FARE CALCULATOR</Text>
         <ActivityIndicator size="large" color="#2A9423" style={styles.activityIndicator} />
       </View>
+      {/* Credits in the most bottom of the screen */}
+      <View style={styles.credits}>
+        <Text style={styles.creditsText}>
+          ID: 6652410029
+        </Text>
+        <Text style={styles.creditsText}>
+          NAME: พีระภัทร ล้ออัศจรรย์
+        </Text>
+      </View>
     </View>
   )
 }
@@ -27,10 +36,10 @@ const styles = StyleSheet.create({
     flex: 1,
     justifyContent: 'center',
     alignItems: 'center',
-    backgroundColor: '#FFBB00',
+    backgroundColor: '#Fed700',
   },
   card: {
-    backgroundColor: '#FFD95D',
+    backgroundColor: '#fee34c',
     padding: 20,
     borderRadius: 10,
     width: '90%',
@@ -43,17 +52,26 @@ const styles = StyleSheet.create({
   },
   cardTitle: {
     fontSize: 30,
-    fontWeight: 'bold',
-    fontFamily: 'NotoSansThai_700Bold',
+    fontFamily: 'Kanit_700Bold',
     paddingBottom: 10,
   },
   cardDescription: {
     fontSize: 14,
-    fontWeight: 'bold',
-    fontFamily: 'NotoSansThai_700Bold',
+    fontFamily: 'Kanit_700Bold',
     color: '#2A9423',
   },
   activityIndicator: {
     marginTop: 20,
+  },
+  credits: {
+    position: 'absolute',
+    bottom: 80,
+    alignItems: 'center',
+  },
+  creditsText: {
+    fontSize: 22,
+    fontFamily: 'Kanit_700Bold',
+    color: '#5A5757',
+    textAlign: 'center',
   },
 })
